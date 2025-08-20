@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator-container">
+    <h2>Simple Calculator</h2>
+
+    <input type="number" id="num1" placeholder="First number" class="input-field">
+    
+    <select id="operation" class="select-field">
+      <option value="+">+</option>
+      <option value="-">-</option>
+      <option value="*">*</option>
+      <option value="/">/</option>
+    </select>
+    
+    <input type="number" id="num2" placeholder="Second number" class="input-field">
+    
+    <div class="btn-group">
+      <button id="equalBtn" class="btn equal">=</button>
+      <button id="clearBtn" class="btn clear">Clear</button>
+    </div>
+
+    <p id="result" class="result-text">Result will appear here</p>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
